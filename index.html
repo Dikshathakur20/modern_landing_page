@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modern Landing Page</title>
+    <!--bootstrap css-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <!--bootstrap icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .hero-section{
+            background: linear-gradient(135deg,#6366f1 0%,#a855f7 100%);
+            padding:120px 0;
+            min-height:100vh;
+        }
+        .feature-icon{
+            width:64px;
+            height:64px;
+            background:#6366f1;
+            color:white;
+            border-radius:12px;
+            align-items:center;
+            display:flex;
+            justify-content: center;
+            font-size: 20px;
+            margin-bottom: 1rem;
+        }
+        .card{
+            border: none;
+            transition: transform 0.3s ease;
+        }
+        .card:hover{
+            transform: translateY(-5px);
+        }
+        .card-pricing-card {
+           transition: all 0.3s ease;
+           border: 1px solid #e0e0e0;
+           border-radius: 12px;
+           background: #fff;
+           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-pricing-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+            border-color: #007bff;
+        }
+
+        .card-pricing-card .btn {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .card-pricing-card:hover .btn {
+            background-color: #007bff;
+            color: #fff;
+            border-color: #007bff;
+        }
+        .testimonial-img{
+            width:80px;
+            height:80px;
+            border-radius:50%;
+            object-fit: cover;
+        }
+        .social-links a{
+             text-decoration: none;
+        }
+        #contact .form-control:focus {
+             box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.25);
+             border-color: #6366f1;
+        }
+
+
+    </style>
+ </head>
+  <body>
+    <!--bootstrap js-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <!--navbar begin-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a href="" class="navbar-brand fw-bold text-primary">
+                <i class="bi bi-boxes"></i>StartUp
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class=" collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a  class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a  class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a  class="nav-link" href="#Testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a  class="btn btn-primary ms-2" href="#contact">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--navbar ends-->
+
+    <!--hero section start here-->
+    <section class="hero-section text-white align-items-center">
+            <div class="container ">
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-6 text-center text-lg-start">
+                        <h1 class="display-4 fw-bold mb-4">Transform  Your Business with Our Solution</h1>
+                        <p class="lead mb-4">Empower your business with cutting edge tools and insights. Start your journey today.</p>
+                        <div class="d-flex flex-coloumn flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+                            <a  class="btn btn-light btn-lg w-100 w-sm-auto" href="#contact">Get Started</a>
+                            <a  class="btn btn-outline-light btn-lg w-100 w-sm-auto" href="#contact">Learn More</a>
+                           
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img class="img-fluid rounded-4" src="https://cdn.pixabay.com/photo/2020/03/09/15/59/scifi-4916165_1280.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!--hero section end here-->
+
+    <!--features start -->
+    <section id="features" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Amazing features</h2>
+                <p class="text-muted">Discover what makes us different</p>
+            </div>
+            <div class="row g-4">
+                <!--feature 1-->
+                <div class=" col-md-4">
+                    <div class="card h-100 p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-gear"></i>
+                        </div>
+                        <h4>Easy Integration</h4>
+                        <p class="text-muted">Seamlessly integrate with  your existing tools and workflows.</p>
+                    </div>
+                </div>
+                <!--feature 2-->
+                <div class=" col-md-4">
+                    <div class="card h-100 p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4>Secure & Reliable</h4>
+                        <p class="tetx-muted">Your data is protected with enterprise-grade  security.</p>
+                    </div>
+                </div>
+                <!--feature3-->
+                <div class=" col-md-4">
+                    <div class="card h-100 p-4">
+                        <div class="feature-icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h4>Analytics</h4>
+                        <p class="tetx-muted">Get insights with powerful analytics tools.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--features end -->
+    <!--pricing-->
+    <section id="pricing" class="bg-light py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2>Simple pricing</h2>
+                <p class="text-muted">Choose the plan that works for you</p>
+            </div>
+            <div class="row g-4">
+                <!--Basic paln-->
+                <div class="col-lg-4">
+                    <div class="card-pricing-card h-100 p-4">
+                        <div class="card-body">
+                            <h5 class="text-muted">Basic</h5>
+                            <h2 class="display-4 fw-bold mb-4">
+                                $7<small class="fs-6">month</small>
+                            </h2>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>Basic features
+                                </li>
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>1 User
+                                </li>
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>5GB storage
+                                </li>
+                                <a  class= "btn btn-outline-primary w-100" href="#contact">Get started</a>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--Popular-->
+                <div class="col-lg-4">
+                    <div class="card-pricing-card h-100 p-4">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2 fw-bold fs-5">Popular</span>
+                            <h5 class="text-muted">Pro</h5>
+                            <h2 class="display-4 fw-bold mb-4">
+                                $27<small class="fs-6">month</small>
+                            </h2>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i> All Basic features
+                                </li>
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>5 User
+                                </li>
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>50GB storage
+                                </li>
+                                <a  class= "btn btn-outline-primary w-100" href="#contact" >Get started</a>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--enterprise plan-->
+                <div class="col-lg-4">
+                    <div class="card-pricing-card h-100 p-4">
+                        <div class="card-body">
+                            <h5 class="text-muted">Enterprise</h5>
+                            <h2 class="display-4 fw-bold mb-4">
+                                $90<small class="fs-6">month</small>
+                            </h2>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>All Pro features
+                                </li>
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>Unlimited User
+                                </li>
+                                <li class="mb-3">
+                                    <i class="bi bi-check text-primary me-2"></i>1TB storage
+                                </li>
+                                <a  class= "btn btn-outline-primary w-100" href="#contact" >Contact us</a>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!--pricing end-->
+    <!--testimonial-->
+    <section id="Testimonials" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fwt-bold ">What our client say</h2>
+                <p class="text-muted">Trusted by Thousands of campanies</p>
+            </div>
+            <div class="row g-4">
+                <!--testimonial 1-->
+                <div class="col-md-4">
+                    <div class="card h-100 p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img 
+                            class="testimonial-img" 
+                            src="https://cdn.pixabay.com/photo/2022/08/12/12/25/vulture-7381642_1280.jpg" alt="client 1"/>
+                            <div>
+                                <h5 class="mb-0">John des</h5>
+                                <small class="text-muted"> CEO, Company</small>
+                            </div>
+                            
+                        </div>
+                        <p class="text-muted">
+                            "Amazing product! It has transformed how we do business."
+                        </p>
+                    </div>
+                </div>
+                <!--testimonial 2-->
+                <div class="col-md-4">
+                    <div class="card h-100 p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img 
+                            class="testimonial-img" 
+                            src="https://cdn.pixabay.com/photo/2015/08/14/08/52/man-888175_1280.jpg" alt="client 2"/>
+                            <div>
+                                <h5 class="mb-0">Simon wazehl</h5>
+                                <small class="text-muted"> Founder, Tech Co</small>
+                            </div>
+                            
+                        </div>
+                        <p class="text-muted">
+                            "Incredible support and powerful features.Highly recommended!"
+                        </p>
+                    </div>
+                </div>
+                <!--testimonial3-->
+                <div class="col-md-4">
+                    <div class="card h-100 p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img 
+                            class="testimonial-img" 
+                            src="https://cdn.pixabay.com/photo/2019/08/06/22/48/artificial-intelligence-4389372_1280.jpg" alt="client 2"/>
+                            <div>
+                                <h5 class="mb-0">Avihoc sheiz</h5>
+                                <small class="text-muted"> CEO, Startup</small>
+                            </div>
+                            
+                        </div>
+                        <p class="text-muted">
+                            "The best Solution we've found for our business needs."
+                        </p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <!--testimonial end-->
+    
+    <!--contact-->
+    <section id="contact" class="bg-light py-5">
+        <div class="container py-5">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="card shadow rounded-4 border-0">
+                <div class="card-body p-4 p-md-5">
+                  <h3 class="fw-bold mb-4 text-primary text-center">Get in Touch</h3>
+                  <form>
+                    <div class="mb-3">
+                      <label class="form-label">Name</label>
+                      <input type="text" class="form-control form-control-lg rounded-3" placeholder="Your name">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">Email</label>
+                      <input type="email" class="form-control form-control-lg rounded-3" placeholder="Your email">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">Message</label>
+                      <textarea class="form-control form-control-lg rounded-3" rows="4" placeholder="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-100 rounded-3 mt-3">
+                      <i class="bi bi-send me-2"></i>Send Message
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+    <!--contact--end-->
+    <!--footer-->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>StartUp</h5>
+                    <p>© 2025 Your Company Name. All rights reserved.</p>
+
+                </div>
+                <div class="col-md-6 mb-0 text-md-end">
+                    <div class="social-links">
+                        <a  class="text-white"href="#">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a  class="text-white"href="#">
+                            <i class="bi bi-linkedIn"></i>
+                        </a>
+                        <a  class="text-white"href="#">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a  class="text-white"href="#">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--footer end-->
+
+  </body>
+</html>
